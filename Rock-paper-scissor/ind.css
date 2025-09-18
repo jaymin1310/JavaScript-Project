@@ -1,0 +1,81 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+h1 {
+  background-color: rgb(2, 14, 45);
+  color: white;
+  text-align: center;
+  font-size: 40px;
+}
+img {
+  height: 200px;
+  width: 200px;
+  object-fit: cover;
+  box-sizing: border-box;
+  border-radius: 50%;
+}
+.img {
+  display: flex;
+  justify-content: center;
+  margin-top: 3rem;
+  gap: 4rem;
+}
+.img > div {
+  height: 210px;
+  width: 210px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 6px solid white;
+  border-radius: 50%;
+}
+.img > div:hover {
+  border: 6px solid rgb(26, 6, 1);
+}
+.score {
+  display: flex;
+  justify-content: center;
+  gap: 5rem;
+  margin-top: 3rem;
+}
+.score > div {
+  font-size: 40px;
+  font-weight: lighter;
+}
+#scr {
+  text-align: center;
+}
+.msg-cont {
+  margin-top: 2rem;
+  display: flex;
+  justify-content: center;
+}
+.msg {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80px;
+  width: 400px;
+  background-color: rgb(13, 58, 155);
+  color: white;
+  font-size: 30px;
+  border-radius: 3rem;
+}
+.newbtn {
+  height: 60px;
+  width: 200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(11, 77, 118);
+  color: white;
+  font-size: 30px;
+  justify-self: center;
+  margin-top: 2rem;
+  border-radius: 3rem;
+  border: 2px solid white;
+}
+.newbtn:hover {
+  border: 2px solid black;
+}
