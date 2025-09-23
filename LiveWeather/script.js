@@ -11,6 +11,7 @@ const desc = document.querySelector("#desc-value");
 const weaIcon = document.querySelector("#weather-icon");
 const humVal = document.querySelector("#humidity-value");
 const windVal = document.querySelector("#wind-value");
+const cityN = document.querySelector("#city-name");
 displayWeather = (data) => {
   loading.style.display = "none";
   const temperature = data.main.temp;
@@ -24,9 +25,10 @@ displayWeather = (data) => {
 
   temp.innerText = temperature;
   desc.innerText = description;
-  weaIcon.src = "https://openweathermap.org/img/wn/10d@2x.png";
+  weaIcon.src = `https://openweathermap.org/img/wn/${data.weather[0].icon}@2x.png`;
   humVal.innerText = humidity;
   windVal.innerText = windSpeed;
+  cityN.innerText = cityName;
   // console.log(`City: ${cityName}`);
   // console.log(`Temperature: ${temperature}°C`);
   // console.log(`Description: ${description}`);
@@ -51,13 +53,19 @@ async function getWeatherData(city) {
     notFound.style.display = "block";
   }
 }
-searchBtn.addEventListener("click", () => {
+function submitCity() {
   let city = cityQuery.value.trim();
-  //console.log(city);
   if (city) {
     getWeatherData(city);
   } else {
     notFound.style.display = "none";
     weatherBox.style.display = "none";
   }
+  cityQuery.value = "";
+}
+cityQuery.addEventListener("keyup", (e) => {
+  if (e.key === "Enter") {
+    submitCity();
+  }
 });
+searchBtn.addEventListener("click", submitKey);
