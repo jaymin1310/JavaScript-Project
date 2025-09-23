@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <div class="search-box">
+        <input type="text" id="cityInput" placeholder="Enter city name" />
+        <button id="searchBtn"><i class="bx bx-search-alt"></i></button>
+      </div>
+      <div class="loading">
+        <p>Please Wait Fetching data...</p>
+      </div>
+      <div class="weather-box">
+        <div class="weather-info">
+          <img id="weather-icon" src="" alt="Weather Icon" />
+          <p class="temperature"><span id="temp-value"></span>°C</p>
+          <p class="description"><span id="desc-value"></span></p>
+        </div>
+        <div class="weather-details">
+          <div class="humidity">
+            <i class="bx bxs-water"></i>
+            <p><span id="humidity-value"></span>%</p>
+            <p>Humidity</p>
+          </div>
+          <div class="wind">
+            <i class="bx bxs-wind"></i>
+            <p><span id="wind-value"></span> km/h</p>
+            <p>Wind Speed</p>
+          </div>
+        </div>
+      </div>
+      <div class="not-found">
+        <img src="https://via.placeholder.com/150/0000FF/FFFFFF?text=404" />
+        <p>City not found!</p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
