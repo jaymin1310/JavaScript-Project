@@ -1,4 +1,4 @@
-const apiKey = "&appid=bd3033352728417fffe29bc568b4ae79&units=metric";
+const apiKey = "&appid=${KEY}&units=metric";
 const URL = `https://api.openweathermap.org/data/2.5/weather?q=`;
 
 const cityQuery = document.querySelector("#cityInput");
